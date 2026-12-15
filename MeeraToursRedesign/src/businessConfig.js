@@ -9,9 +9,10 @@ export const BUSINESS_INFO = {
   phoneDisplay: "+91 95038 93513",
 
   // Replace these with your official social profile URLs.
-  instagramUrl: "https://www.instagram.com/",
-  facebookUrl: "https://www.facebook.com/",
+  instagramUrl: "https://www.instagram.com/meeratours_travels?evlk=eGMzaXJmNGNkMGJl
+ ",
+  facebookUrl: "https://www.facebook.com/share/1EWEYTya8B/",
 
   // Service areas displayed across the website
-  serviceAreas: "Pune & Mumbai"
+  serviceAreas: "ALL INDIA"
 };
