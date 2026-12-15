@@ -127,7 +127,7 @@ function App() {
   return <div className="site-shell">
     <div className="topbar">
       <div className="container topbar-inner">
-        <span>Serving travel enquiries across <b>Pune & Mumbai</b></span>
+        <span>Serving travel enquiries across <b>ALL INDIA</b></span>
         <div><a href={`tel:+${BUSINESS_INFO.whatsappNumber}`}>Call {phoneDisplay}</a><span className="top-separator">•</span><a href={waLink("Hello Meera Tours & Travels. I have a travel enquiry.")} target="_blank" rel="noreferrer">WhatsApp us</a></div>
       </div>
     </div>
